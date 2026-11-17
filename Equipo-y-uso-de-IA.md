@@ -10,7 +10,7 @@
 
 ## Uso de IA
 
-Usamos Claude (Anthropic) para:
+Usamos Claude (Anthropic) con los modelos Claude Opus 5.5 y Claude Fable 5.2 para:
 
 - Cableado y diagnóstico del bus I2C.
 - Firmware del ESP32: servidor web, hilos, MQTT y silenciado.
