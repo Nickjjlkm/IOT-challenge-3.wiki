@@ -33,7 +33,6 @@ Algunas de las preguntas que le hicimos:
 
 | Parte | Hecho con IA | Hecho por el equipo |
 |---|---|---|
-| Texto de la wiki | 80 % | 20 % |
 | Código del firmware | 75 % | 25 % |
 
 ## Anexos
